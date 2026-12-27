@@ -1,0 +1,102 @@
+{
+  "product": "editor",
+  "format": "ostroext/v2",
+  "id": "com.ostro.builtin.templates",
+  "slug": "com.ostro.builtin.templates",
+  "type": "templates",
+  "kind": "template",
+  "name": "Multi-Track OTIO Social Templates",
+  "version": "2.0.0",
+  "category": "templates",
+  "summary": "16:9 YouTube Intro, 9:16 Creator Hook Reel, and Podcast Split-Screen OpenTimelineIO starter timelines.",
+  "author": "Ostro Official",
+  "publisherId": "pub.ostro.official",
+  "publisherTier": "Tier 1 · OTIO Templates",
+  "license": "MIT",
+  "minEditorVersion": "2.0.0",
+  "supportedPlatforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "permissions": [
+    "ui:slot",
+    "timeline:write"
+  ],
+  "keywords": [
+    "ostroclip",
+    "templates",
+    "template"
+  ],
+  "repoUrl": "https://github.com/OstroClip/extensions/tree/main/extensions/templates/com.ostro.builtin.templates",
+  "repositoryDirectory": "extensions/templates/com.ostro.builtin.templates",
+  "files": [
+    "manifest.json",
+    "README.md",
+    "ostroext.json"
+  ],
+  "payload": {
+    "format": "ostroext/v2",
+    "id": "com.ostro.builtin.templates",
+    "slug": "com.ostro.builtin.templates",
+    "name": "Multi-Track OTIO Social Templates",
+    "kind": "template",
+    "category": "templates",
+    "version": "2.0.0",
+    "minEditorVersion": "2.0.0",
+    "tier": "Tier 1 · OTIO Templates",
+    "publisher": "Ostro Official",
+    "publisherId": "pub.ostro.official",
+    "description": "16:9 YouTube Intro, 9:16 Creator Hook Reel, and Podcast Split-Screen OpenTimelineIO starter timelines.",
+    "supportedPlatforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "permissions": [
+      "ui:slot",
+      "timeline:write"
+    ],
+    "panel": "templates",
+    "items": [
+      {
+        "id": "tpl-yt-16x9",
+        "panel": "templates",
+        "name": "16:9 YouTube Intro",
+        "category": "YouTube",
+        "kind": "media",
+        "trackType": "video",
+        "durationSec": 6,
+        "accent": "#6d28d9",
+        "badge": "16:9"
+      },
+      {
+        "id": "tpl-reel-9x16",
+        "panel": "templates",
+        "name": "9:16 Creator Hook Reel",
+        "category": "Shorts",
+        "kind": "media",
+        "trackType": "video",
+        "durationSec": 5,
+        "accent": "#4f46e5",
+        "badge": "9:16"
+      },
+      {
+        "id": "tpl-podcast-split",
+        "panel": "templates",
+        "name": "Podcast Split-Screen",
+        "category": "Podcast",
+        "kind": "media",
+        "trackType": "video",
+        "durationSec": 7,
+        "accent": "#2563eb",
+        "badge": "Split"
+      }
+    ],
+    "sha256": "510c7f586c63efacb2bf039595f98850b6c698f06c213f2a5a44b9f7394a6de9",
+    "signature": "VlQRNw3N2i+BytcAwhyOK+IIqj9l0bdzXLFFKrxN+C91bgQROuGESK60wiySjIv8SnmVGpOAWJ8IhGqYDN5QBA==",
+    "publicKey": "MCowBQYDK2VwAyEAIvTF8kbviflM+jiKn1GjP2NnOOQ822ZaeSkLcv089ao=",
+    "algorithm": "Ed25519+SHA-256",
+    "publishedAt": "2026-12-25T00:00:00.000Z"
+  }
+}
